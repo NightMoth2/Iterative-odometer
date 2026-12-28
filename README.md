@@ -192,7 +192,7 @@ odometer.setDigitMaxVal('C');
 odometer.initOdometer();
 ```
 
-This uses numeric character values to generate `AAA`, `CAA`, `BAA`, `DAA`-style combinations, based on the incremental order of the configured ASCII range. Reading and formatting as characters with `char(odometer.getDigit(i))` provides direct character output.
+This uses numeric character values to generate `AAA`, `AAB`, `AAC`, `ABA`, and subsequent combinations. Reading and formatting as characters with `char(odometer.getDigit(i))` provides direct character output.
 
 ## Important Notes
 
